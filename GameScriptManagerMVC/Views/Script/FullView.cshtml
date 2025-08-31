@@ -1,0 +1,15 @@
+﻿@model List<string>
+@{
+    ViewData["Title"] = "Full Story View";
+}
+
+<h2>📜 Full Story</h2>
+
+<div style="white-space: pre-line; border:1px solid #ccc; padding:10px;">
+    @foreach (var line in Model)
+    {
+        <p>@line</p>
+    }
+</div>
+
+<a href="/Script/Index">⬅️ Back</a>

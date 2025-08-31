@@ -1,0 +1,21 @@
+﻿@{
+    ViewData["Title"] = "Line View";
+}
+
+<h2>▶️ Line-by-Line View</h2>
+
+<div style="border:1px solid #ccc; padding:10px; margin-bottom:15px;">
+    <p>@ViewBag.CurrentStory</p>
+</div>
+
+<form method="post" action="/Script/Previous" style="display:inline;">
+    <button type="submit">⏮️ Previous</button>
+</form>
+
+<form method="post" action="/Script/Next" style="display:inline;">
+    <button type="submit">Next ▶️</button>
+</form>
+
+<br />
+<br />
+<a href="/Script/Index">⬅️ Back</a>

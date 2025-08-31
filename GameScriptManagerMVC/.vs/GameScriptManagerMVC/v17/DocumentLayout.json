@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|c:\\users\\aiden\\source\\repos\\gamescriptmanagermvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|c:\\users\\aiden\\source\\repos\\gamescriptmanagermvc\\views\\script\\lineview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|solutionrelative:views\\script\\lineview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|c:\\users\\aiden\\source\\repos\\gamescriptmanagermvc\\views\\script\\fullview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|solutionrelative:views\\script\\fullview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|c:\\users\\aiden\\source\\repos\\gamescriptmanagermvc\\views\\script\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|solutionrelative:views\\script\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|c:\\users\\aiden\\source\\repos\\gamescriptmanagermvc\\controllers\\scriptcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|solutionrelative:controllers\\scriptcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|c:\\users\\aiden\\source\\repos\\gamescriptmanagermvc\\models\\scriptlinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|solutionrelative:models\\scriptlinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|c:\\users\\aiden\\source\\repos\\gamescriptmanagermvc\\models\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7FF96A-11C2-435C-8F6C-AD6E67122144}|GameScriptManagerMVC.csproj|solutionrelative:models\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T08:25:59.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ScriptLinkedList.cs",
+              "DocumentMoniker": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Models\\ScriptLinkedList.cs",
+              "RelativeDocumentMoniker": "Models\\ScriptLinkedList.cs",
+              "ToolTip": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Models\\ScriptLinkedList.cs",
+              "RelativeToolTip": "Models\\ScriptLinkedList.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T08:24:34.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LineView.cshtml",
+              "DocumentMoniker": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Views\\Script\\LineView.cshtml",
+              "RelativeDocumentMoniker": "Views\\Script\\LineView.cshtml",
+              "ToolTip": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Views\\Script\\LineView.cshtml",
+              "RelativeToolTip": "Views\\Script\\LineView.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T08:22:52.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FullView.cshtml",
+              "DocumentMoniker": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Views\\Script\\FullView.cshtml",
+              "RelativeDocumentMoniker": "Views\\Script\\FullView.cshtml",
+              "ToolTip": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Views\\Script\\FullView.cshtml",
+              "RelativeToolTip": "Views\\Script\\FullView.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T08:22:37.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Views\\Script\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Script\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Views\\Script\\Index.cshtml",
+              "RelativeToolTip": "Views\\Script\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T08:22:28.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Node.cs",
+              "DocumentMoniker": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Models\\Node.cs",
+              "RelativeDocumentMoniker": "Models\\Node.cs",
+              "ToolTip": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Models\\Node.cs",
+              "RelativeToolTip": "Models\\Node.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T08:21:35.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ScriptController.cs",
+              "DocumentMoniker": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Controllers\\ScriptController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ScriptController.cs",
+              "ToolTip": "C:\\Users\\aiden\\source\\repos\\GameScriptManagerMVC\\Controllers\\ScriptController.cs",
+              "RelativeToolTip": "Controllers\\ScriptController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T08:21:15.766Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
